@@ -415,40 +415,31 @@
 			<convert type="TiviAtvText">Trim3</convert>
 		</widget>
 
-		<!-- DVB: SNR / AGC percentage bars; IPTV: stream speed -->
-		<widget source="session.FrontendStatus" render="Label" position="1476,943" size="112,28" text=" "
-		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
+		<!-- DVB signal indicators -->
+		<widget source="session.FrontendStatus" render="Label" position="1424,943" size="76,28" text=" " backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
 			<convert type="TiviAtvSignal">IsDVB</convert>
 			<convert type="ConditionalShowHide" />
 		</widget>
-		<widget source="session.FrontendStatus" render="Progress" position="1476,943" size="112,28"
-		        foregroundColor="#00718096,#00ffffff,horizontal" cornerRadius="14" borderWidth="0"
-		        transparent="1" zPosition="3">
+		<widget source="session.FrontendStatus" render="Progress" position="1424,943" size="76,28" foregroundColor="#00718096,#00ffffff,horizontal" cornerRadius="14" borderWidth="0" transparent="1" zPosition="3">
 			<convert type="TiviAtvSignal">SNR</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1476,943" size="112,28"
-		        font="TMB;17" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center"
-		        noWrap="1" zPosition="4">
+		<widget source="session.FrontendStatus" render="Label" position="1424,943" size="76,28" font="TMB;14" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center" noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">SNRText</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1600,943" size="112,28" text=" "
-		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
+
+		<widget source="session.FrontendStatus" render="Label" position="1508,943" size="76,28" text=" " backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
 			<convert type="TiviAtvSignal">IsDVB</convert>
 			<convert type="ConditionalShowHide" />
 		</widget>
-		<widget source="session.FrontendStatus" render="Progress" position="1600,943" size="112,28"
-		        foregroundColor="#00718096,#00ffffff,horizontal" cornerRadius="14" borderWidth="0"
-		        transparent="1" zPosition="3">
+		<widget source="session.FrontendStatus" render="Progress" position="1508,943" size="76,28" foregroundColor="#00718096,#00ffffff,horizontal" cornerRadius="14" borderWidth="0" transparent="1" zPosition="3">
 			<convert type="TiviAtvSignal">AGC</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1600,943" size="112,28"
-		        font="TMB;17" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center"
-		        noWrap="1" zPosition="4">
+		<widget source="session.FrontendStatus" render="Label" position="1508,943" size="76,28" font="TMB;14" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center" noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">AGCText</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1476,940" size="376,34"
-		        font="TMB;24" foregroundColor="textDim" transparent="1" halign="right" valign="center"
-		        noWrap="1" zPosition="4">
+
+		<!-- IPTV stream speed -->
+		<widget source="session.FrontendStatus" render="Label" position="1424,940" size="160,34" font="TMB;20" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">Speed</convert>
 		</widget>
 	
