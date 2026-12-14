@@ -68,7 +68,10 @@ class TiviAtvSignal(Poll, Converter, object):
 	def percent(self, name):
 		"""snr / agc -> 0-100, tuner yoksa None."""
 		raw = getattr(self.source, name, None)
-		return None if raw is None else raw * 100 // 65536
+		if raw is None:
+			return None
+		value = int(round(float(raw) * 100.0 / 65536.0))
+		return max(0, min(100, value))
 
 	def netSpeed(self):
 		"""Mbit/s - iki olcum arasindaki rx farkindan.
@@ -108,7 +111,7 @@ class TiviAtvSignal(Poll, Converter, object):
 			return "" if snr is None else pct(snr)
 		if self.mode == AGC_TEXT:
 			agc = self.percent("agc")
-			return "" if snr is None or agc is None else pct(agc)
+			return "" if agc is None else pct(agc)
 		if self.mode == BER:
 			ber = getattr(self.source, "ber", None)
 			return "" if ber is None else "BER %s" % ber
