@@ -27,7 +27,7 @@ their own variants in the skin (see [Other images](#other-images-openvix)).
 2. **Install.** Paste:
 
    ```sh
-   wget -qO- https://raw.githubusercontent.com/lynexa883/TiviATV-FHD-Custom/main/installer.sh | sh
+   wget -qO- https://raw.githubusercontent.com/lynexa883/TiviATV-FHD-persian/main/installer.sh | sh
    ```
 
    The script downloads the latest package, verifies its sha256 and installs
