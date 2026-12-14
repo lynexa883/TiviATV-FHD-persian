@@ -1,13 +1,13 @@
 #!/bin/sh
 # TiviATV FHD installer (run on the openATV / enigma2 box over telnet or SSH):
 #
-#   wget -qO- https://raw.githubusercontent.com/lynexa883/TiviATV-FHD-Custom/main/installer.sh | sh
+#   wget -qO- https://raw.githubusercontent.com/lynexa883/TiviATV-FHD-persian/main/installer.sh | sh
 #
 # Downloads the latest package from dist/, verifies its sha256 and installs it
 # with opkg. Run it again to update; your font choice (fonts.xml) is kept.
 # Remove: opkg remove enigma2-plugin-skins-tiviatv-fhd
 
-RAW="${TIVIATV_RAW:-https://raw.githubusercontent.com/lynexa883/TiviATV-FHD-Custom/main}"  # test: TIVIATV_RAW=http://...
+RAW="${TIVIATV_RAW:-https://raw.githubusercontent.com/lynexa883/TiviATV-FHD-persian/main}"  # test: TIVIATV_RAW=http://...
 PKG="enigma2-plugin-skins-tiviatv-fhd"
 TMP="/tmp/tiviatv-fhd.$$"
 
