@@ -451,7 +451,25 @@
 		        noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">Speed</convert>
 		</widget>
-	</screen>
+	
+		<!-- CPU -->
+		<eLabel position="1592,940" size="58,34" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="17" zPosition="2" />
+		<widget source="global.CurrentTime" render="Label" position="1592,940" size="58,34" font="TMB;13" foregroundColor="text" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="TiviAtvSystemInfo">CPU</convert>
+		</widget>
+
+		<!-- Temperature -->
+		<eLabel position="1658,940" size="70,34" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="17" zPosition="2" />
+		<widget source="global.CurrentTime" render="Label" position="1658,940" size="70,34" font="TMB;13" foregroundColor="text" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="TiviAtvSystemInfo">TEMP</convert>
+		</widget>
+
+		<!-- Receiver IP -->
+		<eLabel position="1736,940" size="116,34" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="17" zPosition="2" />
+		<widget source="global.CurrentTime" render="Label" position="1736,940" size="116,34" font="TMB;12" foregroundColor="text" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="TiviAtvSystemInfo">IP</convert>
+		</widget>
+</screen>
 
 	<!-- ============================================================
 	     SECOND INFOBAR  -  program detayi
@@ -711,7 +729,21 @@
 		        font="TM;24" foregroundColor="textFaint" transparent="1" zPosition="2">
 			<convert type="EventName">FullDescription</convert>
 		</widget>
-	</screen>
+	
+		<!-- TiviATV Channel Info -->
+		<eLabel position="1180,1028" size="190,40" backgroundColor="chip" cornerRadius="14" zPosition="2" />
+		<widget source="ServiceEvent" render="Label" position="1192,1028" size="166,40" font="TMB;20" foregroundColor="text" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="TiviAtvChannelInfo">Satellite</convert>
+		</widget>
+		<eLabel position="1382,1028" size="270,40" backgroundColor="chip" cornerRadius="14" zPosition="2" />
+		<widget source="ServiceEvent" render="Label" position="1394,1028" size="246,40" font="TMB;20" foregroundColor="text" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="TiviAtvChannelInfo">Frequency</convert>
+		</widget>
+		<eLabel position="1664,1028" size="192,40" backgroundColor="chip" cornerRadius="14" zPosition="2" />
+		<widget source="global.CurrentTime" render="Label" position="1676,1028" size="168,40" font="TMB;20" foregroundColor="text" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="TiviAtvSystemInfo">CPU</convert>
+		</widget>
+</screen>
 
 	<screen name="SimpleChannelSelection" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="transparent" title="Channel Selection">
 		<eLabel position="0,0"    size="1000,1080" backgroundColor="glass" zPosition="0" />
