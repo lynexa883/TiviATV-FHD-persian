@@ -415,7 +415,7 @@
 			<convert type="TiviAtvText">Trim3</convert>
 		</widget>
 
-		<!-- DVB signal indicators -->
+				<!-- DVB signal indicators -->
 		<widget source="session.FrontendStatus" render="Label" position="1424,943" size="76,28" text=" " backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
 			<convert type="TiviAtvSignal">IsDVB</convert>
 			<convert type="ConditionalShowHide" />
